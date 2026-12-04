@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World in One Day — 3 December 2026</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 1024px; }
+  body {
+    font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+    background: #f6efe0; color: #1d2a2a; overflow: hidden;
+    padding: 16px 20px 12px 20px;
+    display: flex; flex-direction: column; gap: 7px;
+  }
+  .teal { color: #0e5a5e; } .coral { color: #e8502f; }
+
+  /* ---------- header ---------- */
+  header { display: flex; justify-content: space-between; align-items: stretch; height: 116px; }
+  .kicker { font-size: 15px; font-weight: 700; letter-spacing: 3.5px; color: #0e5a5e; }
+  .date { font-size: 72px; font-weight: 900; line-height: 0.98; letter-spacing: -1px; color: #123c40; }
+  .date .day { color: #e8502f; }
+  .subdate { font-size: 22px; font-weight: 700; letter-spacing: 6px; color: #0e5a5e; margin-top: 2px; }
+  .count {
+    background: #e8502f; color: #fff; width: 216px; border-radius: 10px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+  }
+  .count .n { font-size: 62px; font-weight: 900; line-height: 1; }
+  .count .t { font-size: 16.5px; font-weight: 700; letter-spacing: 2.5px; text-align: center; line-height: 1.25; }
+
+  /* ---------- hero ---------- */
+  .hero {
+    background: #ffffff; border: 2px solid #123c40; border-left: 14px solid #e8502f;
+    border-radius: 8px; height: 142px; padding: 12px 16px; display: flex; gap: 16px;
+  }
+  .hero .main { flex: 1; }
+  .tag { font-size: 13.5px; font-weight: 700; letter-spacing: 2px; color: #0e5a5e; }
+  .hero h1 { font-size: 32px; font-weight: 900; line-height: 1.04; color: #123c40; margin: 3px 0 5px 0; }
+  .hero p { font-size: 16px; line-height: 1.3; }
+  .hero .stat {
+    width: 196px; background: #0e5a5e; color: #fff; border-radius: 8px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 8px;
+  }
+  .hero .stat .big { font-size: 30px; font-weight: 900; line-height: 1.05; }
+  .hero .stat .small { font-size: 13px; letter-spacing: 1.5px; margin-top: 5px; line-height: 1.3; }
+  .num {
+    display: inline-block; background: #e8502f; color: #fff; font-weight: 900;
+    border-radius: 50%; text-align: center; vertical-align: 2px; margin-right: 6px;
+  }
+  .hero .num { width: 26px; height: 26px; font-size: 16px; line-height: 26px; }
+
+  /* ---------- grid ---------- */
+  .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+  .panel {
+    background: #fffdf7; border: 1.5px solid #d8cdb2; border-top: 5px solid #0e5a5e;
+    border-radius: 6px; height: 99px; padding: 7px 10px 6px 10px; overflow: hidden;
+  }
+  .panel .num { width: 17px; height: 17px; font-size: 11px; line-height: 17px; margin-right: 4px; }
+  .panel .place { font-size: 11.5px; font-weight: 700; letter-spacing: 1.4px; color: #0e5a5e; }
+  .panel h2 { font-size: 15.5px; font-weight: 900; line-height: 1.08; color: #123c40; margin: 2px 0 3px 0; }
+  .panel p { font-size: 12px; line-height: 1.22; color: #33413f; }
+
+  /* ---------- map ---------- */
+  .mapband { background: #0a3238; border-radius: 8px; height: 182px; padding: 8px 12px 6px 12px; }
+  .mapband .mtitle { color: #f6efe0; font-size: 13px; font-weight: 700; letter-spacing: 3px; }
+  .mapband .mtitle span { color: #ff8a6b; }
+
+  /* ---------- ticker ---------- */
+  .ticker { background: #123c40; border-radius: 8px; height: 80px; padding: 7px 14px; color: #f6efe0; overflow: hidden; }
+  .ticker .tt { font-size: 12px; font-weight: 900; letter-spacing: 2.5px; color: #ff8a6b; }
+  .ticker p { font-size: 12.4px; line-height: 1.38; margin-top: 2px; }
+  .ticker b { color: #ffffff; }
+  .ticker .tn { color: #ff8a6b; font-weight: 900; }
+
+  /* ---------- footer ---------- */
+  footer { display: flex; justify-content: space-between; align-items: baseline; height: 20px; }
+  footer .src { font-size: 13.5px; color: #44534f; }
+  footer .src b { color: #0e5a5e; }
+  footer .fd { font-size: 13.5px; font-weight: 700; letter-spacing: 2px; color: #e8502f; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <div class="kicker">THE WORLD IN ONE DAY</div>
+    <div class="date"><span class="day">3</span> DECEMBER</div>
+    <div class="subdate">2026 &middot; THURSDAY</div>
+  </div>
+  <div class="count">
+    <div class="n">20</div>
+    <div class="t">STORIES OF<br>THE DAY</div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="main">
+    <div class="tag"><span class="num">1</span>KYIV &middot; UKRAINE &mdash; WAR IN EUROPE</div>
+    <h1>RUSSIA STRIKES KYIV SHOPPING CENTRE</h1>
+    <p>A strike on a shopping centre in Kyiv&rsquo;s Obolon district led a wave of drone and
+       missile attacks that overwhelmed the capital&rsquo;s air defences.</p>
+  </div>
+  <div class="stat">
+    <div class="big">AT LEAST<br>4 KILLED</div>
+    <div class="small">IN THE DAY&rsquo;S HEAVIEST BARRAGE ON THE CAPITAL</div>
+  </div>
+</section>
+
+<section class="grid">
+  <article class="panel">
+    <div><span class="num">2</span><span class="place">GLOBAL MARKETS &middot; MONEY</span></div>
+    <h2>BITCOIN CRASHES 14% TO A TWO-YEAR LOW</h2>
+    <p>Bitcoin plunges to about $52,000 as AI encryption fears drag the crypto market below $2 trillion.</p>
+  </article>
+  <article class="panel">
+    <div><span class="num">3</span><span class="place">WASHINGTON &middot; TECH</span></div>
+    <h2>NVIDIA CHIEF GRILLED OVER CHINA CHIPS</h2>
+    <p>Huang tells senators he believes Nvidia&rsquo;s AI chips were smuggled into China, in a bruising hearing.</p>
+  </article>
+  <article class="panel">
+    <div><span class="num">4</span><span class="place">WASHINGTON &middot; SECURITY</span></div>
+    <h2>TECH GIANTS SOUND ENCRYPTION ALARM</h2>
+    <p>Big Tech backs an urgent NSA call to move the world to quantum-proof encryption as AI advances.</p>
+  </article>
+  <article class="panel">
+    <div><span class="num">5</span><span class="place">WASHINGTON &middot; POLITICS</span></div>
+    <h2>SENATE VOTES TO FORCE EPSTEIN FILES OUT</h2>
+    <p>The Senate votes unanimously to force the release of more US files on Jeffrey Epstein.</p>
+  </article>
+  <article class="panel">
+    <div><span class="num">6</span><span class="place">NEW DELHI &middot; POLITICS</span></div>
+    <h2>INDIA VOTES TO EXPAND PARLIAMENT</h2>
+    <p>Parliament approves bills to enlarge the legislature and redraw the electoral map; critics cry foul.</p>
+  </article>
+  <article class="panel">
+    <div><span class="num">7</span><span class="place">OTTAWA &middot; CLIMATE</span></div>
+    <h2>CANADA CONCEDES ITS CLIMATE TARGET</h2>
+    <p>PM Carney admits Canada will miss its 2030 climate target as his projects bill passes.</p>
+  </article>
+  <article class="panel">
+    <div><span class="num">8</span><span class="place">GLOBAL &middot; CLIMATE</span></div>
+    <h2>STRONGEST EL NI&Ntilde;O ON RECORD</h2>
+    <p>The UN declares the strongest El Ni&ntilde;o since records began as world temperatures hit new heights.</p>
+  </article>
+  <article class="panel">
+    <div><span class="num">9</span><span class="place">KATHMANDU &middot; DISASTER</span></div>
+    <h2>NEPAL DECLARES 3,915 MISSING DEAD</h2>
+    <p>Those missing since August&rsquo;s glacial-lake flood &mdash; 623 of them foreigners &mdash; are declared dead.</p>
+  </article>
+  <article class="panel">
+    <div><span class="num">10</span><span class="place">STRAIT OF HORMUZ &middot; ENERGY</span></div>
+    <h2>TANKER HITS SEA MINE IN HORMUZ</h2>
+    <p>Tehran says a tanker struck a sea mine and caught fire leaving the strait; the claim is unverified.</p>
+  </article>
+  <article class="panel">
+    <div><span class="num">11</span><span class="place">RIYADH &middot; MIDDLE EAST</span></div>
+    <h2>MISSILE DEBRIS TEARS INTO RIYADH TOWER</h2>
+    <p>Debris from an intercepted Houthi missile rips into a tower; Syria&rsquo;s navy chief is among four killed.</p>
+  </article>
+  <article class="panel">
+    <div><span class="num">12</span><span class="place">CARACAS &middot; AMERICAS</span></div>
+    <h2>GONZ&Aacute;LEZ RETURNS FROM EXILE</h2>
+    <p>Edmundo Gonz&aacute;lez, recognised abroad as Venezuela&rsquo;s election winner, flies home after two years away.</p>
+  </article>
+  <article class="panel">
+    <div><span class="num">13</span><span class="place">NEW YORK &middot; SPORT</span></div>
+    <h2>BASEBALL OWNERS LOCK OUT PLAYERS</h2>
+    <p>MLB owners lock out the players in a salary-cap fight, throwing the 2027 season into doubt.</p>
+  </article>
+</section>
+
+<section class="mapband">
+  <div class="mtitle">WHERE IT HAPPENED <span>&mdash; EVERY NUMBER ON THE NEWS MAP</span></div>
+  <svg id="worldmap" width="984" height="146" viewBox="0 0 984 146"></svg>
+</section>
+
+<section class="ticker">
+  <div class="tt">ALSO TODAY</div>
+  <p><span class="tn">14</span> <b>BEIRUT</b> roads blocked a third day over Hezbollah case &middot;
+     <span class="tn">15</span> <b>JERUSALEM</b> Bennett ultimatum jolts coalition race &middot;
+     <span class="tn">16</span> <b>OSLO</b> Nobel peace chair ousted in rare move &middot;
+     <span class="tn">17</span> <b>KALAHARI</b> 40+ elephants die as pump fails &middot;
+     <span class="tn">18</span> <b>GAZA</b> boy drowns as rain floods Gaza &middot;
+     <span class="tn">19</span> <b>PARIS</b> &lsquo;human zoo&rsquo; remains head home after 134 years &middot;
+     <span class="tn">20</span> <b>FIJI</b> Cyclone Xavier re-forms</p>
+</section>
+
+<footer>
+  <div class="src">Sources: <b>Reuters</b> &middot; <b>Associated Press</b> &middot; <b>BBC News</b> &mdash; figures as first reported on the day</div>
+  <div class="fd">3 DEC 2026</div>
+</footer>
+
+<script>
+// Simplified continent outlines as [lon, lat] polygons, projected equirectangularly.
+var LAND = [
+ // North America
+ [[-168,65],[-150,70],[-130,71],[-115,69],[-100,69],[-90,69],[-82,68],[-78,62],[-70,58],[-65,52],[-60,47],[-66,45],[-70,42],[-74,39],[-75,35],[-79,33],[-81,31],[-80,27],[-82,28],[-85,30],[-89,30],[-94,29],[-97,27],[-97,24],[-96,19],[-92,15],[-87,13],[-83,9],[-79,9],[-84,12],[-90,14],[-95,16],[-100,17],[-105,20],[-108,23],[-111,26],[-114,30],[-119,34],[-122,37],[-124,42],[-124,47],[-128,51],[-135,57],[-150,60],[-158,56],[-165,60]],
+ // Greenland
+ [[-46,60],[-42,62],[-32,68],[-24,70],[-19,72],[-20,77],[-28,81],[-45,80],[-55,76],[-56,70],[-53,64]],
+ // South America
+ [[-78,7],[-75,10],[-71,12],[-64,11],[-60,8],[-54,6],[-51,2],[-50,-1],[-44,-3],[-38,-5],[-35,-8],[-37,-11],[-39,-14],[-39,-18],[-41,-23],[-46,-24],[-49,-29],[-52,-33],[-55,-35],[-58,-39],[-62,-41],[-63,-44],[-65,-47],[-66,-51],[-67,-54],[-70,-54],[-72,-52],[-74,-48],[-74,-42],[-73,-36],[-72,-30],[-70,-23],[-70,-18],[-74,-15],[-77,-11],[-80,-6],[-81,-3],[-80,1],[-77,3]],
+ // Africa
+ [[-6,35],[-2,35],[3,37],[10,37],[11,34],[20,32],[25,32],[30,31],[33,29],[35,24],[37,21],[39,17],[41,14],[43,12],[46,11],[50,12],[51,10],[46,5],[42,0],[40,-6],[40,-12],[38,-17],[36,-21],[35,-25],[33,-28],[29,-32],[25,-34],[20,-35],[18,-33],[17,-30],[16,-26],[14,-21],[13,-16],[12,-11],[13,-6],[11,-2],[9,2],[8,4],[4,6],[-3,5],[-8,5],[-12,8],[-15,11],[-17,15],[-17,19],[-16,23],[-15,27],[-13,29],[-10,31]],
+ // Madagascar
+ [[44,-13],[47,-14],[50,-17],[48,-21],[46,-24],[45,-25],[44,-22],[43,-18]],
+ // Eurasia
+ [[-9,37],[-9,44],[-9,48],[-5,48],[-1,50],[2,51],[5,53],[8,54],[8,57],[12,56],[18,56],[21,55],[24,57],[25,59],[23,60],[21,62],[21,65],[25,66],[30,65],[33,66],[36,64],[41,64],[45,66],[50,68],[58,69],[68,69],[75,70],[85,70],[95,71],[105,71],[115,71],[125,71],[135,71],[145,71],[155,70],[165,69],[175,68],[178,65],[178,62],[170,60],[162,58],[160,53],[156,51],[152,48],[150,44],[143,43],[141,40],[140,37],[136,35],[133,34],[129,33],[127,35],[124,38],[121,37],[120,33],[121,30],[120,27],[117,25],[113,22],[110,20],[108,17],[107,13],[106,9],[104,6],[101,6],[99,9],[98,13],[96,16],[94,17],[92,20],[91,22],[88,22],[86,20],[84,19],[82,16],[80,14],[78,9],[76,10],[74,13],[72,18],[71,20],[69,22],[67,23],[66,25],[62,25],[59,25],[57,26],[55,26],[53,27],[51,28],[50,29],[48,29],[49,27],[51,25],[54,24],[56,24],[58,23],[59,22],[57,20],[55,17],[53,15],[50,13],[46,12],[44,12],[43,14],[42,17],[40,20],[39,23],[37,26],[35,29],[34,31],[35,34],[36,36],[33,36],[30,36],[27,36],[26,38],[23,36],[21,37],[19,39],[19,41],[16,40],[15,38],[17,40],[19,42],[15,44],[12,44],[10,44],[8,44],[6,43],[3,43],[3,41],[0,39],[-1,38],[-2,37]],
+ // Britain
+ [[-5,50],[-3,53],[-5,56],[-6,58],[-8,55],[-6,52]],
+ // Japan
+ [[130,31],[133,34],[137,35],[140,36],[141,40],[142,44],[143,44],[141,42],[139,38],[135,34],[131,32]],
+ // Sumatra, Borneo, Java, Sulawesi, New Guinea, Philippines
+ [[95,5],[100,0],[104,-3],[106,-6],[103,-4],[98,2]],
+ [[109,1],[113,3],[117,5],[119,2],[117,-2],[113,-3],[110,-2]],
+ [[106,-6],[110,-7],[114,-8],[114,-9],[108,-8]],
+ [[119,0],[121,1],[123,0],[121,-2],[120,-4],[119,-2]],
+ [[131,-1],[136,-2],[141,-3],[146,-6],[150,-9],[147,-8],[142,-7],[137,-5],[132,-3]],
+ [[120,13],[121,16],[122,18],[121,14]],
+ // Australia
+ [[113,-22],[114,-28],[115,-33],[118,-35],[124,-33],[130,-32],[134,-33],[136,-35],[138,-36],[140,-38],[144,-38],[147,-39],[150,-37],[153,-32],[153,-27],[152,-25],[150,-22],[147,-19],[144,-14],[142,-11],[141,-13],[143,-16],[142,-19],[141,-21],[140,-18],[139,-17],[136,-15],[136,-12],[135,-12],[132,-11],[129,-14],[126,-14],[123,-17],[121,-19],[118,-20],[114,-21]],
+ // New Zealand
+ [[167,-45],[170,-43],[173,-41],[174,-39],[176,-38],[174,-41],[172,-43],[169,-46]]
+];
+// Story pins: [number, lat, lon, dx, dy] (dx/dy = pixel jitter for crowded clusters)
+var PINS = [
+ [1, 50.45, 30.52, 0, 0],      // Kyiv
+ [2, 51.5, -0.12, 0, -7],      // Bitcoin — London markets
+ [3, 38.9, -77.0, -4, 3],      // Washington — Huang hearing
+ [4, 37.8, -122.4, 0, 0],      // Silicon Valley — encryption
+ [5, 38.9, -77.0, 6, -4],      // Washington — Epstein vote
+ [6, 28.6, 77.2, 0, 0],        // New Delhi
+ [7, 45.4, -75.7, 5, -4],      // Ottawa
+ [8, -2.0, -155.0, 0, 0],      // El Niño — equatorial Pacific
+ [9, 27.7, 85.3, 4, -3],       // Kathmandu
+ [10, 26.5, 56.3, 3, -4],      // Strait of Hormuz
+ [11, 24.7, 46.7, -3, 4],      // Riyadh
+ [12, 10.5, -66.9, 0, 0],      // Caracas
+ [13, 40.7, -74.0, 4, 3],      // New York — MLB
+ [14, 33.9, 35.5, -6, -5],     // Beirut
+ [15, 31.8, 35.2, 5, 4],       // Jerusalem
+ [16, 59.9, 10.7, 0, 0],       // Oslo
+ [17, -22.5, 23.5, 0, 0],      // Kalahari
+ [18, 31.5, 34.5, -6, 5],      // Gaza
+ [19, 48.9, 2.35, -5, 6],      // Paris
+ [20, -17.7, -172.0, 0, 0]     // Fiji — Cyclone Xavier (Pacific edge)
+];
+var svg = document.getElementById('worldmap');
+var NS = 'http://www.w3.org/2000/svg';
+var W = 984, H = 146;
+function px(lon) { return (lon + 180) / 360 * W; }
+function py(lat) { return (84 - lat) / 138 * H; }
+LAND.forEach(function (poly) {
+  var p = document.createElementNS(NS, 'polygon');
+  p.setAttribute('points', poly.map(function (c) { return px(c[0]).toFixed(1) + ',' + py(c[1]).toFixed(1); }).join(' '));
+  p.setAttribute('fill', '#175d64');
+  svg.appendChild(p);
+});
+PINS.forEach(function (pin) {
+  var x = px(pin[2]) + pin[3], y = py(pin[1]) + pin[4];
+  var c = document.createElementNS(NS, 'circle');
+  c.setAttribute('cx', x); c.setAttribute('cy', y); c.setAttribute('r', 8);
+  c.setAttribute('fill', '#e8502f'); c.setAttribute('stroke', '#f6efe0'); c.setAttribute('stroke-width', '1.2');
+  svg.appendChild(c);
+  var t = document.createElementNS(NS, 'text');
+  t.setAttribute('x', x); t.setAttribute('y', y + 3.2);
+  t.setAttribute('text-anchor', 'middle');
+  t.setAttribute('font-size', '9.5'); t.setAttribute('font-weight', '900');
+  t.setAttribute('fill', '#ffffff'); t.setAttribute('font-family', 'Liberation Sans, sans-serif');
+  t.textContent = pin[0];
+  svg.appendChild(t);
+});
+</script>
+</body>
+</html>
